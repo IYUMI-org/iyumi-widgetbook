@@ -135541,7 +135541,7 @@ for(;;)switch(s){case 0:m=J.aK(a)
 l=A.dq(m.i(a,"apiKey"))
 if(l==null)throw A.f(A.l8($.bbA(),null,"API key is required",null))
 p=t.N
-o=A.aM(["apiKey",l,"flavor","flutter","flavorVersion","12.4.0"],p,p)
+o=A.aM(["apiKey",l,"flavor","flutter","flavorVersion","12.5.0"],p,p)
 n=A.dq(m.i(a,"appUserId"))
 if(n!=null&&n.length!==0)o.m(0,"appUserId",n)
 q.zM("configure",[o])
